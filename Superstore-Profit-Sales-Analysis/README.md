@@ -1,6 +1,6 @@
-************************************************
-** SUPERSTORE PROFIT & SALES ANALYSIS PROJECT **
-************************************************
+**********************************************
+# SUPERSTORE PROFIT & SALES ANALYSIS PROJECT #
+**********************************************
 
 # Project Overview #
 The Superstore Profit and Sales Analysis Dashboard is an interactive Excel and Power BI based data analysis project developed to understand business sales performance and profitability.  
