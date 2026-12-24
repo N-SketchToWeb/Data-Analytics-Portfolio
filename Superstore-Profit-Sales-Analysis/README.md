@@ -37,5 +37,6 @@ Key Business Insights
 - Identified top-performing products across categories.
 - Compared sales and profitability across customer segments.
 
+
 Conclusion
 This project demonstrates the use of Excel, SQL and Power BI to analyse sales data, understand business performance, and communicate findings through dashboards and business insights.
