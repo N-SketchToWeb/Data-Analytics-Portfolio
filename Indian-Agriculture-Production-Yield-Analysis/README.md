@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="agriculture_thumbnail.jpeg" width="100%" alt="Indian Agriculture Production and Yield Analysis">
+  <img src="" width="100%" alt="Indian Agriculture Production and Yield Analysis">
 </p>
 
 
