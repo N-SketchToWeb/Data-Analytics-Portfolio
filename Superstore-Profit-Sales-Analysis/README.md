@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="superstore_thumbnail.jpeg" width="100%" alt="Indian Agriculture Production and Yield Analysis">
+</p>
+
 **********************************************
 # SUPERSTORE PROFIT & SALES ANALYSIS PROJECT #
 **********************************************
