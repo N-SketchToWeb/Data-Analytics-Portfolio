@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="portfolio.jpeg" width="100%" alt="Indian Agriculture Production and Yield Analysis">
+</p>
+
 # Data-Analytics-Portfolio
 
 Welcome to my Data Analytics Portfolio!
